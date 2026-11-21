@@ -1,0 +1,12 @@
+start 
+read student_num 
+load students_list
+if student_num found in students_list
+print "Entry is permitted"
+else 
+print "Entry is prohibited" 
+stop 
+___
+Required data : Student seat number and  Student seating list 
+expected output: "Entry is permitted" or " Entry is prohibited" 
+__
