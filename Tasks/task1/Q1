@@ -1,0 +1,7 @@
+start
+read degree
+if degree>=50 
+print "success"
+if degree<50
+print " failure"
+stop
