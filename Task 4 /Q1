@@ -1,0 +1,27 @@
+
+// Online IDE - Code Editor, Compiler, Interpreter
+// Q1 The Triangle problem 
+
+#include<iostream>
+
+using namespace std;
+
+int main()
+{
+    int A=0  , B=0 , C=0 ;
+    cout<<"Enter the side lengts of the triangle: ";
+    cin>> A >> B >> C ;
+    if (A+B>C && A+C>B && B+C>A && A>0 && B>0 && C> 0)
+    {
+     cout<<"The Triangle is valid "<<endl;
+      if  ( A==B && B==C ){
+     cout<<"The triangle is Equilateral";}
+     else if  ( A==B || B==C || C==A){
+     cout<<" The triangle is isosceles";}
+     else if  
+      ( A!=B && B!=C && A!=C){
+     cout<<"The traiangle is scalene";}}
+      else 
+      cout<< "invalid triangle";
+    return 0;
+}
